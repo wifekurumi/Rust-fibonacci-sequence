@@ -11,7 +11,6 @@ fn main() {
     a.resize(num, 0);
     generator(num, &mut a);
 
-    a.sort();
     let mut i = 1;
     for element in &a {
         println!("a[{i}] = {element}");
